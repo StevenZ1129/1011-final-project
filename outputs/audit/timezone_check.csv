@@ -1,0 +1,4 @@
+headline_type,n,most_common_stored_hour,expected_ET_hour,implied_hours_to_add_for_ET
+pre-market,101,3,8,5
+mid-day,68,8,12,4
+after-hours,12,13,17,4

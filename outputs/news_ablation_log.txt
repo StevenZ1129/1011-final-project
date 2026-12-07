@@ -1,0 +1,111 @@
+[lag] dropped 6 artefact jumps; rows 845,358
+  lag target_1_days_return Ridge price
+  lag target_1_days_return HGB   price
+  lag target_1_days_return Ridge price+L0
+  lag target_1_days_return HGB   price+L0
+  lag target_1_days_return Ridge price+L0+L1(LM)
+  lag target_1_days_return HGB   price+L0+L1(LM)
+  lag target_1_days_return Ridge price+L0+L2(FinBERT)
+  lag target_1_days_return HGB   price+L0+L2(FinBERT)
+  lag target_1_days_return Ridge price+L0+L1+L2
+  lag target_1_days_return HGB   price+L0+L1+L2
+  lag target_mkt Ridge price
+  lag target_mkt HGB   price
+  lag target_mkt Ridge price+L0
+  lag target_mkt HGB   price+L0
+  lag target_mkt Ridge price+L0+L1(LM)
+  lag target_mkt HGB   price+L0+L1(LM)
+  lag target_mkt Ridge price+L0+L2(FinBERT)
+  lag target_mkt HGB   price+L0+L2(FinBERT)
+  lag target_mkt Ridge price+L0+L1+L2
+  lag target_mkt HGB   price+L0+L1+L2
+[same] dropped 6 artefact jumps; rows 845,358
+  same(leaky) target_1_days_return Ridge price
+  same(leaky) target_1_days_return Ridge price+L0
+  same(leaky) target_1_days_return Ridge price+L0+L1(LM)
+  same(leaky) target_1_days_return Ridge price+L0+L2(FinBERT)
+  same(leaky) target_1_days_return Ridge price+L0+L1+L2
+  same(leaky) target_mkt Ridge price
+  same(leaky) target_mkt Ridge price+L0
+  same(leaky) target_mkt Ridge price+L0+L1(LM)
+  same(leaky) target_mkt Ridge price+L0+L2(FinBERT)
+  same(leaky) target_mkt Ridge price+L0+L1+L2
+
+=== target=target_1_days_return  subset=all (n val=104,872, dev=105,769) ===
+                                     RMSE                 R2                 IC            IC_t       
+split                                 val      dev       val       dev      val       dev   val    dev
+model       features                                                                                  
+Random Walk -                    0.014506 0.018657 -0.001898 -0.000466      NaN       NaN   NaN    NaN
+Ridge       price                0.014503 0.018718 -0.001464 -0.006969 0.005343 -0.010657 0.537 -1.026
+            price+L0             0.014506 0.018714 -0.001830 -0.006589 0.006093 -0.011227 0.636 -1.125
+            price+L0+L1(LM)      0.014506 0.018715 -0.001862 -0.006690 0.006639 -0.011056 0.705 -1.122
+            price+L0+L2(FinBERT) 0.014506 0.018714 -0.001851 -0.006586 0.005470 -0.010150 0.576 -1.029
+            price+L0+L1+L2       0.014506 0.018715 -0.001896 -0.006669 0.006095 -0.010249 0.653 -1.051
+HGB         price                0.014524 0.018770 -0.004431 -0.012542 0.006032 -0.020836 0.596 -2.212
+            price+L0             0.014523 0.018767 -0.004197 -0.012310 0.005890 -0.022009 0.583 -2.331
+            price+L0+L1(LM)      0.014523 0.018767 -0.004197 -0.012310 0.005890 -0.022009 0.583 -2.331
+            price+L0+L2(FinBERT) 0.014523 0.018767 -0.004197 -0.012310 0.005890 -0.022009 0.583 -2.331
+            price+L0+L1+L2       0.014523 0.018767 -0.004197 -0.012310 0.005890 -0.022009 0.583 -2.331
+
+=== target=target_1_days_return  subset=news_days (n val=45,611, dev=51,586) ===
+                                     RMSE                 R2                 IC            IC_t       
+split                                 val      dev       val       dev      val       dev   val    dev
+model       features                                                                                  
+Random Walk -                    0.015528 0.019433 -0.000871 -0.000396      NaN       NaN   NaN    NaN
+Ridge       price                0.015538 0.019492 -0.002056 -0.006488 0.007011 -0.010550 0.651 -0.977
+            price+L0             0.015542 0.019483 -0.002628 -0.005608 0.007677 -0.011380 0.742 -1.116
+            price+L0+L1(LM)      0.015542 0.019485 -0.002690 -0.005790 0.008918 -0.010951 0.890 -1.100
+            price+L0+L2(FinBERT) 0.015542 0.019483 -0.002647 -0.005570 0.006276 -0.009027 0.618 -0.905
+            price+L0+L1+L2       0.015543 0.019484 -0.002741 -0.005725 0.007828 -0.009044 0.797 -0.926
+HGB         price                0.015564 0.019536 -0.005465 -0.011044 0.001960 -0.024594 0.181 -2.536
+            price+L0             0.015562 0.019535 -0.005247 -0.010918 0.002846 -0.025997 0.262 -2.672
+            price+L0+L1(LM)      0.015562 0.019535 -0.005247 -0.010918 0.002846 -0.025997 0.262 -2.672
+            price+L0+L2(FinBERT) 0.015562 0.019535 -0.005247 -0.010918 0.002846 -0.025997 0.262 -2.672
+            price+L0+L1+L2       0.015562 0.019535 -0.005247 -0.010918 0.002846 -0.025997 0.262 -2.672
+
+=== target=target_mkt  subset=all (n val=104,872, dev=105,769) ===
+                                     RMSE                 R2                 IC            IC_t       
+split                                 val      dev       val       dev      val       dev   val    dev
+model       features                                                                                  
+Random Walk -                    0.013707 0.015794  0.000000  0.000000      NaN       NaN   NaN    NaN
+Ridge       price                0.013707 0.015802 -0.000055 -0.000908 0.010744 -0.009624 1.000 -0.849
+            price+L0             0.013709 0.015804 -0.000269 -0.001186 0.009785 -0.013539 0.989 -1.303
+            price+L0+L1(LM)      0.013708 0.015804 -0.000241 -0.001182 0.010322 -0.012873 1.067 -1.260
+            price+L0+L2(FinBERT) 0.013709 0.015804 -0.000304 -0.001165 0.008796 -0.012364 0.912 -1.225
+            price+L0+L1+L2       0.013709 0.015804 -0.000280 -0.001178 0.009139 -0.012209 0.964 -1.225
+HGB         price                0.013707 0.015794  0.000022  0.000103 0.006361  0.005277 0.915  0.669
+            price+L0             0.013707 0.015794  0.000022  0.000103 0.006361  0.005277 0.915  0.669
+            price+L0+L1(LM)      0.013707 0.015794  0.000022  0.000103 0.006361  0.005277 0.915  0.669
+            price+L0+L2(FinBERT) 0.013707 0.015794  0.000030  0.000088 0.006986  0.004536 0.942  0.569
+            price+L0+L1+L2       0.013707 0.015794  0.000030  0.000088 0.006986  0.004536 0.942  0.569
+
+=== target=target_mkt  subset=news_days (n val=45,611, dev=51,586) ===
+                                     RMSE                 R2                 IC               IC_t       
+split                                 val      dev       val       dev      val       dev      val    dev
+model       features                                                                                     
+Random Walk -                    0.014825 0.016663 -0.000118 -0.000000      NaN       NaN      NaN    NaN
+Ridge       price                0.014827 0.016669 -0.000391 -0.000684 0.009970 -0.007467    0.894 -0.631
+            price+L0             0.014828 0.016671 -0.000631 -0.000945 0.005507 -0.012999    0.541 -1.246
+            price+L0+L1(LM)      0.014828 0.016671 -0.000573 -0.000937 0.007169 -0.011326    0.736 -1.117
+            price+L0+L2(FinBERT) 0.014829 0.016671 -0.000694 -0.000904 0.004029 -0.010181    0.414 -1.033
+            price+L0+L1+L2       0.014828 0.016671 -0.000647 -0.000929 0.004744 -0.009747    0.505 -1.010
+HGB         price                0.014826 0.016662 -0.000307  0.000129 0.000606  0.005939 0.077142  0.701
+            price+L0             0.014826 0.016662 -0.000307  0.000129 0.000606  0.005939 0.077142  0.701
+            price+L0+L1(LM)      0.014826 0.016662 -0.000307  0.000129 0.000606  0.005939 0.077142  0.701
+            price+L0+L2(FinBERT) 0.014826 0.016662 -0.000267  0.000101 0.001771  0.004226    0.215  0.492
+            price+L0+L1+L2       0.014826 0.016662 -0.000267  0.000101 0.001771  0.004226    0.215  0.492
+
+=== lag vs same-day (leaky upper bound), Ridge, all rows ===
+                                                      IC               R2         
+split                                                dev     val      dev      val
+target               variant     features                                         
+target_1_days_return lag         price          -0.01066 0.00534 -0.00697 -0.00146
+                                 price+L0+L1+L2 -0.01025 0.00609 -0.00667 -0.00190
+                     same(leaky) price          -0.01066 0.00534 -0.00697 -0.00146
+                                 price+L0+L1+L2 -0.01036 0.00747 -0.00684 -0.00188
+target_mkt           lag         price          -0.00962 0.01074 -0.00091 -0.00006
+                                 price+L0+L1+L2 -0.01221 0.00914 -0.00118 -0.00028
+                     same(leaky) price          -0.00962 0.01074 -0.00091 -0.00006
+                                 price+L0+L1+L2 -0.00786 0.01399 -0.00105 -0.00008
+
+saved /Users/pilipalapiu/Desktop/NYU/1011fp/src/../outputs/news_ablation

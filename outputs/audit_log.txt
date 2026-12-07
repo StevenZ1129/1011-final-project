@@ -1,0 +1,183 @@
+Restricting to 505 tickers
+Reading news: data/raw/All_external.csv
+  [All_external.csv] 100,000 rows read  [All_external.csv] 200,000 rows read  [All_external.csv] 300,000 rows read  [All_external.csv] 400,000 rows read  [All_external.csv] 500,000 rows read  [All_external.csv] 600,000 rows read  [All_external.csv] 700,000 rows read  [All_external.csv] 800,000 rows read  [All_external.csv] 900,000 rows read  [All_external.csv] 1,000,000 rows read  [All_external.csv] 1,100,000 rows read  [All_external.csv] 1,200,000 rows read  [All_external.csv] 1,300,000 rows read  [All_external.csv] 1,400,000 rows read  [All_external.csv] 1,500,000 rows read  [All_external.csv] 1,600,000 rows read  [All_external.csv] 1,700,000 rows read  [All_external.csv] 1,800,000 rows read  [All_external.csv] 1,900,000 rows read  [All_external.csv] 2,000,000 rows read  [All_external.csv] 2,100,000 rows read  [All_external.csv] 2,200,000 rows read  [All_external.csv] 2,300,000 rows read  [All_external.csv] 2,400,000 rows read  [All_external.csv] 2,500,000 rows read  [All_external.csv] 2,600,000 rows read  [All_external.csv] 2,700,000 rows read  [All_external.csv] 2,800,000 rows read  [All_external.csv] 2,900,000 rows read  [All_external.csv] 3,000,000 rows read  [All_external.csv] 3,100,000 rows read  [All_external.csv] 3,200,000 rows read  [All_external.csv] 3,300,000 rows read  [All_external.csv] 3,400,000 rows read  [All_external.csv] 3,500,000 rows read  [All_external.csv] 3,600,000 rows read  [All_external.csv] 3,700,000 rows read  [All_external.csv] 3,800,000 rows read  [All_external.csv] 3,900,000 rows read  [All_external.csv] 4,000,000 rows read  [All_external.csv] 4,100,000 rows read  [All_external.csv] 4,200,000 rows read  [All_external.csv] 4,300,000 rows read  [All_external.csv] 4,400,000 rows read  [All_external.csv] 4,500,000 rows read  [All_external.csv] 4,600,000 rows read  [All_external.csv] 4,700,000 rows read  [All_external.csv] 4,800,000 rows read  [All_external.csv] 4,900,000 rows read  [All_external.csv] 5,000,000 rows read  [All_external.csv] 5,100,000 rows read  [All_external.csv] 5,200,000 rows read  [All_external.csv] 5,300,000 rows read  [All_external.csv] 5,400,000 rows read  [All_external.csv] 5,500,000 rows read  [All_external.csv] 5,600,000 rows read  [All_external.csv] 5,700,000 rows read  [All_external.csv] 5,800,000 rows read  [All_external.csv] 5,900,000 rows read  [All_external.csv] 6,000,000 rows read  [All_external.csv] 6,100,000 rows read  [All_external.csv] 6,200,000 rows read  [All_external.csv] 6,300,000 rows read  [All_external.csv] 6,400,000 rows read  [All_external.csv] 6,500,000 rows read  [All_external.csv] 6,600,000 rows read  [All_external.csv] 6,700,000 rows read  [All_external.csv] 6,800,000 rows read  [All_external.csv] 6,900,000 rows read  [All_external.csv] 7,000,000 rows read  [All_external.csv] 7,100,000 rows read  [All_external.csv] 7,200,000 rows read  [All_external.csv] 7,300,000 rows read  [All_external.csv] 7,400,000 rows read  [All_external.csv] 7,500,000 rows read  [All_external.csv] 7,600,000 rows read  [All_external.csv] 7,700,000 rows read  [All_external.csv] 7,800,000 rows read  [All_external.csv] 7,900,000 rows read  [All_external.csv] 8,000,000 rows read  [All_external.csv] 8,100,000 rows read  [All_external.csv] 8,200,000 rows read  [All_external.csv] 8,300,000 rows read  [All_external.csv] 8,400,000 rows read  [All_external.csv] 8,500,000 rows read  [All_external.csv] 8,600,000 rows read  [All_external.csv] 8,700,000 rows read  [All_external.csv] 8,800,000 rows read  [All_external.csv] 8,900,000 rows read  [All_external.csv] 9,000,000 rows read  [All_external.csv] 9,100,000 rows read  [All_external.csv] 9,200,000 rows read  [All_external.csv] 9,300,000 rows read  [All_external.csv] 9,400,000 rows read  [All_external.csv] 9,500,000 rows read  [All_external.csv] 9,600,000 rows read  [All_external.csv] 9,700,000 rows read  [All_external.csv] 9,800,000 rows read  [All_external.csv] 9,900,000 rows read  [All_external.csv] 10,000,000 rows read  [All_external.csv] 10,100,000 rows read  [All_external.csv] 10,200,000 rows read  [All_external.csv] 10,300,000 rows read  [All_external.csv] 10,400,000 rows read  [All_external.csv] 10,500,000 rows read  [All_external.csv] 10,600,000 rows read  [All_external.csv] 10,700,000 rows read  [All_external.csv] 10,800,000 rows read  [All_external.csv] 10,900,000 rows read  [All_external.csv] 11,000,000 rows read  [All_external.csv] 11,100,000 rows read  [All_external.csv] 11,200,000 rows read  [All_external.csv] 11,300,000 rows read  [All_external.csv] 11,400,000 rows read  [All_external.csv] 11,500,000 rows read  [All_external.csv] 11,600,000 rows read  [All_external.csv] 11,700,000 rows read  [All_external.csv] 11,800,000 rows read  [All_external.csv] 11,900,000 rows read  [All_external.csv] 12,000,000 rows read  [All_external.csv] 12,100,000 rows read  [All_external.csv] 12,200,000 rows read  [All_external.csv] 12,300,000 rows read  [All_external.csv] 12,400,000 rows read  [All_external.csv] 12,500,000 rows read  [All_external.csv] 12,600,000 rows read  [All_external.csv] 12,700,000 rows read  [All_external.csv] 12,800,000 rows read  [All_external.csv] 12,900,000 rows read  [All_external.csv] 13,000,000 rows read  [All_external.csv] 13,057,514 rows read
+Reading news: data/raw/nasdaq_exteral_data.csv
+  [nasdaq_exteral_data.csv] 100,000 rows read  [nasdaq_exteral_data.csv] 200,000 rows read  [nasdaq_exteral_data.csv] 300,000 rows read  [nasdaq_exteral_data.csv] 400,000 rows read  [nasdaq_exteral_data.csv] 500,000 rows read  [nasdaq_exteral_data.csv] 600,000 rows read  [nasdaq_exteral_data.csv] 700,000 rows read  [nasdaq_exteral_data.csv] 800,000 rows read  [nasdaq_exteral_data.csv] 900,000 rows read  [nasdaq_exteral_data.csv] 1,000,000 rows read  [nasdaq_exteral_data.csv] 1,100,000 rows read  [nasdaq_exteral_data.csv] 1,200,000 rows read  [nasdaq_exteral_data.csv] 1,300,000 rows read  [nasdaq_exteral_data.csv] 1,400,000 rows read  [nasdaq_exteral_data.csv] 1,500,000 rows read  [nasdaq_exteral_data.csv] 1,600,000 rows read  [nasdaq_exteral_data.csv] 1,700,000 rows read  [nasdaq_exteral_data.csv] 1,800,000 rows read  [nasdaq_exteral_data.csv] 1,900,000 rows read  [nasdaq_exteral_data.csv] 2,000,000 rows read  [nasdaq_exteral_data.csv] 2,100,000 rows read  [nasdaq_exteral_data.csv] 2,200,000 rows read  [nasdaq_exteral_data.csv] 2,300,000 rows read  [nasdaq_exteral_data.csv] 2,400,000 rows read  [nasdaq_exteral_data.csv] 2,500,000 rows read  [nasdaq_exteral_data.csv] 2,600,000 rows read  [nasdaq_exteral_data.csv] 2,700,000 rows read  [nasdaq_exteral_data.csv] 2,800,000 rows read  [nasdaq_exteral_data.csv] 2,900,000 rows read  [nasdaq_exteral_data.csv] 3,000,000 rows read  [nasdaq_exteral_data.csv] 3,100,000 rows read  [nasdaq_exteral_data.csv] 3,200,000 rows read  [nasdaq_exteral_data.csv] 3,300,000 rows read  [nasdaq_exteral_data.csv] 3,400,000 rows read  [nasdaq_exteral_data.csv] 3,500,000 rows read  [nasdaq_exteral_data.csv] 3,600,000 rows read  [nasdaq_exteral_data.csv] 3,700,000 rows read  [nasdaq_exteral_data.csv] 3,800,000 rows read  [nasdaq_exteral_data.csv] 3,900,000 rows read  [nasdaq_exteral_data.csv] 4,000,000 rows read  [nasdaq_exteral_data.csv] 4,100,000 rows read  [nasdaq_exteral_data.csv] 4,200,000 rows read  [nasdaq_exteral_data.csv] 4,300,000 rows read  [nasdaq_exteral_data.csv] 4,400,000 rows read  [nasdaq_exteral_data.csv] 4,500,000 rows read  [nasdaq_exteral_data.csv] 4,600,000 rows read  [nasdaq_exteral_data.csv] 4,700,000 rows read  [nasdaq_exteral_data.csv] 4,800,000 rows read  [nasdaq_exteral_data.csv] 4,900,000 rows read  [nasdaq_exteral_data.csv] 5,000,000 rows read  [nasdaq_exteral_data.csv] 5,100,000 rows read  [nasdaq_exteral_data.csv] 5,200,000 rows read  [nasdaq_exteral_data.csv] 5,300,000 rows read  [nasdaq_exteral_data.csv] 5,400,000 rows read  [nasdaq_exteral_data.csv] 5,500,000 rows read  [nasdaq_exteral_data.csv] 5,600,000 rows read  [nasdaq_exteral_data.csv] 5,700,000 rows read  [nasdaq_exteral_data.csv] 5,800,000 rows read  [nasdaq_exteral_data.csv] 5,900,000 rows read  [nasdaq_exteral_data.csv] 6,000,000 rows read  [nasdaq_exteral_data.csv] 6,100,000 rows read  [nasdaq_exteral_data.csv] 6,200,000 rows read  [nasdaq_exteral_data.csv] 6,300,000 rows read  [nasdaq_exteral_data.csv] 6,400,000 rows read  [nasdaq_exteral_data.csv] 6,500,000 rows read  [nasdaq_exteral_data.csv] 6,600,000 rows read  [nasdaq_exteral_data.csv] 6,700,000 rows read  [nasdaq_exteral_data.csv] 6,800,000 rows read  [nasdaq_exteral_data.csv] 6,900,000 rows read  [nasdaq_exteral_data.csv] 7,000,000 rows read  [nasdaq_exteral_data.csv] 7,100,000 rows read  [nasdaq_exteral_data.csv] 7,200,000 rows read  [nasdaq_exteral_data.csv] 7,300,000 rows read  [nasdaq_exteral_data.csv] 7,400,000 rows read  [nasdaq_exteral_data.csv] 7,500,000 rows read  [nasdaq_exteral_data.csv] 7,600,000 rows read  [nasdaq_exteral_data.csv] 7,700,000 rows read  [nasdaq_exteral_data.csv] 7,800,000 rows read  [nasdaq_exteral_data.csv] 7,900,000 rows read  [nasdaq_exteral_data.csv] 8,000,000 rows read  [nasdaq_exteral_data.csv] 8,100,000 rows read  [nasdaq_exteral_data.csv] 8,200,000 rows read  [nasdaq_exteral_data.csv] 8,300,000 rows read  [nasdaq_exteral_data.csv] 8,400,000 rows read  [nasdaq_exteral_data.csv] 8,500,000 rows read  [nasdaq_exteral_data.csv] 8,600,000 rows read  [nasdaq_exteral_data.csv] 8,700,000 rows read  [nasdaq_exteral_data.csv] 8,800,000 rows read  [nasdaq_exteral_data.csv] 8,900,000 rows read  [nasdaq_exteral_data.csv] 9,000,000 rows read  [nasdaq_exteral_data.csv] 9,100,000 rows read  [nasdaq_exteral_data.csv] 9,200,000 rows read  [nasdaq_exteral_data.csv] 9,300,000 rows read  [nasdaq_exteral_data.csv] 9,400,000 rows read  [nasdaq_exteral_data.csv] 9,500,000 rows read  [nasdaq_exteral_data.csv] 9,600,000 rows read  [nasdaq_exteral_data.csv] 9,700,000 rows read  [nasdaq_exteral_data.csv] 9,800,000 rows read  [nasdaq_exteral_data.csv] 9,900,000 rows read  [nasdaq_exteral_data.csv] 10,000,000 rows read  [nasdaq_exteral_data.csv] 10,100,000 rows read  [nasdaq_exteral_data.csv] 10,200,000 rows read  [nasdaq_exteral_data.csv] 10,300,000 rows read  [nasdaq_exteral_data.csv] 10,400,000 rows read  [nasdaq_exteral_data.csv] 10,500,000 rows read  [nasdaq_exteral_data.csv] 10,600,000 rows read  [nasdaq_exteral_data.csv] 10,700,000 rows read  [nasdaq_exteral_data.csv] 10,800,000 rows read  [nasdaq_exteral_data.csv] 10,900,000 rows read  [nasdaq_exteral_data.csv] 11,000,000 rows read  [nasdaq_exteral_data.csv] 11,100,000 rows read  [nasdaq_exteral_data.csv] 11,200,000 rows read  [nasdaq_exteral_data.csv] 11,300,000 rows read  [nasdaq_exteral_data.csv] 11,400,000 rows read  [nasdaq_exteral_data.csv] 11,500,000 rows read  [nasdaq_exteral_data.csv] 11,600,000 rows read  [nasdaq_exteral_data.csv] 11,700,000 rows read  [nasdaq_exteral_data.csv] 11,800,000 rows read  [nasdaq_exteral_data.csv] 11,900,000 rows read  [nasdaq_exteral_data.csv] 12,000,000 rows read  [nasdaq_exteral_data.csv] 12,100,000 rows read  [nasdaq_exteral_data.csv] 12,200,000 rows read  [nasdaq_exteral_data.csv] 12,300,000 rows read  [nasdaq_exteral_data.csv] 12,400,000 rows read  [nasdaq_exteral_data.csv] 12,500,000 rows read  [nasdaq_exteral_data.csv] 12,600,000 rows read  [nasdaq_exteral_data.csv] 12,700,000 rows read  [nasdaq_exteral_data.csv] 12,800,000 rows read  [nasdaq_exteral_data.csv] 12,900,000 rows read  [nasdaq_exteral_data.csv] 13,000,000 rows read  [nasdaq_exteral_data.csv] 13,100,000 rows read  [nasdaq_exteral_data.csv] 13,200,000 rows read  [nasdaq_exteral_data.csv] 13,300,000 rows read  [nasdaq_exteral_data.csv] 13,400,000 rows read  [nasdaq_exteral_data.csv] 13,500,000 rows read  [nasdaq_exteral_data.csv] 13,600,000 rows read  [nasdaq_exteral_data.csv] 13,700,000 rows read  [nasdaq_exteral_data.csv] 13,800,000 rows read  [nasdaq_exteral_data.csv] 13,900,000 rows read  [nasdaq_exteral_data.csv] 14,000,000 rows read  [nasdaq_exteral_data.csv] 14,100,000 rows read  [nasdaq_exteral_data.csv] 14,200,000 rows read  [nasdaq_exteral_data.csv] 14,300,000 rows read  [nasdaq_exteral_data.csv] 14,400,000 rows read  [nasdaq_exteral_data.csv] 14,500,000 rows read  [nasdaq_exteral_data.csv] 14,600,000 rows read  [nasdaq_exteral_data.csv] 14,700,000 rows read  [nasdaq_exteral_data.csv] 14,800,000 rows read  [nasdaq_exteral_data.csv] 14,900,000 rows read  [nasdaq_exteral_data.csv] 15,000,000 rows read  [nasdaq_exteral_data.csv] 15,100,000 rows read  [nasdaq_exteral_data.csv] 15,200,000 rows read  [nasdaq_exteral_data.csv] 15,300,000 rows read  [nasdaq_exteral_data.csv] 15,400,000 rows read  [nasdaq_exteral_data.csv] 15,500,000 rows read  [nasdaq_exteral_data.csv] 15,549,299 rows read/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+/Users/pilipalapiu/Desktop/NYU/1011fp/src/fnspid_audit.py:180: FutureWarning: The default fill_method='pad' in Series.pct_change is deprecated and will be removed in a future version. Either fill in any non-leading NA values prior to calling pct_change or specify 'fill_method=None' to not fill NA values.
+  ret = df["adj close"].pct_change()
+
+Reading prices: data/raw/full_history.zip
+
+=== 1. News files ===
+file                             All_external.csv  nasdaq_exteral_data.csv
+rows_read                                13057514                 15549299
+rows_bad_date                                   0                        0
+rows_no_ticker                            9804627                  9804627
+rows_kept                                  790288                  1482625
+share_with_article_text                       0.0                 0.466966
+share_time_exactly_midnight              0.994534                 0.996756
+share_time_on_the_hour                   0.994534                 0.997081
+share_on_weekend                         0.037496                 0.043855
+duplicate_title_ticker_rows                 45961                   143227
+titles_on_>=5_tickers                       12688                    18117
+rows_from_titles_on_>=5_tickers            117897                   157093
+url_overlap_between_files                  549017                   549017
+
+=== 2. News rows / tickers with news, by year ===
+     All_external.csv                   nasdaq_exteral_data.csv                  
+            news_rows tickers_with_news               news_rows tickers_with_news
+year                                                                             
+2009             4060               298                    4179               321
+2010            29475               340                   32790               392
+2011            52022               367                   57710               415
+2012            64669               370                   79565               419
+2013            52090               380                   74173               430
+2014            53957               388                   85353               436
+2015            82942               392                  121770               445
+2016            85508               397                  134138               455
+2017            73582               401                  136486               457
+2018           107625               408                  171735               463
+2019           123014               402                  170003               455
+2020            61344               395                  119305               440
+2021                0                 0                   58698               285
+2022                0                 0                   99355               293
+2023                0                 0                  137365               328
+
+=== 3. Stock-day coverage 2009-2023 (news rolled forward to next trading day) ===
+      tickers_with_prices  stock_days  stock_days_with_news  share_with_news  median_news_per_news_day  tickers_with_news_on_>=20pct_days
+year                                                                                                                                     
+2009                  381       95452                  1966            0.021                     2.000                                  0
+2010                  384       96466                 16046            0.166                     2.000                                131
+2011                  391       97506                 24794            0.254                     2.000                                248
+2012                  393       98091                 30459            0.311                     2.000                                289
+2013                  400      100099                 30770            0.307                     2.000                                293
+2014                  402      101048                 33013            0.327                     2.000                                299
+2015                  427      106907                 44138            0.413                     2.000                                350
+2016                  428      107724                 48413            0.449                     2.000                                363
+2017                  429      107479                 49687            0.462                     2.000                                364
+2018                  429      107683                 57874            0.537                     3.000                                386
+2019                  432      108716                 58725            0.540                     3.000                                391
+2020                  432       92055                 40590            0.441                     2.000                                388
+2021                  311       78372                 24944            0.318                     1.000                                208
+2022                  311       78061                 34941            0.448                     2.000                                258
+2023                  311       77439                 39653            0.512                     2.000                                272
+
+=== 4. Timestamp check ===
+Stored-hour histogram (non-midnight rows):
+  00:156 01:245 02:306 03:690 04:1037 05:1165 06:2224 07:982 08:701 09:352 10:274 11:199 12:302 13:160 14:58 15:22 16:16 17:24 18:29 19:23 20:64 21:26 22:31 23:44
+Session-worded headlines -> implied offset to US/Eastern:
+headline_type   n  most_common_stored_hour  expected_ET_hour  implied_hours_to_add_for_ET
+   pre-market 101                        3                 8                            5
+      mid-day  68                        8                12                            4
+  after-hours  12                       13                17                            4
+  If the implied offset is not ~-4/-5 (true UTC) the 'UTC' label is wrong; use the implied offset when applying the 16:00 ET cutoff.
+
+=== 5. Prices ===
+tickers: 432, with rows in [2009, 2023]: 432
+  tickers with duplicate_dates>0: 0
+  tickers with missing_values>0: 45
+  tickers with nonpositive_prices>0: 172
+  tickers with high_below_low>0: 7
+  tickers with zero_volume_days>0: 165
+  tickers with split_sized_jumps>0: 68
+  tickers with split_sized_jumps_in_years>0: 23
+  dates with the most split-sized jumps (stitching points?):
+date
+2020-07-06    8
+1981-08-10    6
+1981-08-11    5
+1975-04-11    5
+1975-04-14    5
+1970-01-02    4
+2020-03-09    3
+2020-04-02    3
+  tickers where adj close != close on first day: 367
+
+All tables written to /Users/pilipalapiu/Desktop/NYU/1011fp/outputs/audit/

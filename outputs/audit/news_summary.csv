@@ -1,0 +1,3 @@
+file,rows_read,rows_bad_date,rows_no_ticker,rows_kept,share_with_article_text,share_time_exactly_midnight,share_time_on_the_hour,share_on_weekend,duplicate_title_ticker_rows,titles_on_>=5_tickers,rows_from_titles_on_>=5_tickers,url_overlap_between_files
+All_external.csv,13057514,0,9804627,790288,0.0,0.9945336383698095,0.9945336383698095,0.037496456987832286,45961,12688,117897,549017
+nasdaq_exteral_data.csv,15549299,0,9804627,1482625,0.4669656858612259,0.9967557541522637,0.9970808532164236,0.04385464969226878,143227,18117,157093,549017

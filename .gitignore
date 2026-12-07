@@ -1,0 +1,15 @@
+# large / re-downloadable data
+data/raw/
+data/interim/
+# Loughran-McDonald dictionary: download from its official page (see README)
+data/ref/LM_MasterDictionary_*.csv
+
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# smoke-test runs
+outputs/selection/smoke/
+outputs/interventions/smoke/

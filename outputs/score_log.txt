@@ -1,0 +1,21 @@
+723,298 unique headlines
+LM done: {'lm_positive': 0.12, 'lm_negative': 0.142}
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 7359.39it/s]
+FinBERT on mps, labels ['positive', 'negative', 'neutral'], 723,298 titles
+  shard 1/15  452 titles/s
+  shard 2/15  484 titles/s
+  shard 3/15  496 titles/s
+  shard 4/15  505 titles/s
+  shard 5/15  506 titles/s
+  shard 6/15  506 titles/s
+  shard 7/15  507 titles/s
+  shard 8/15  508 titles/s
+  shard 9/15  510 titles/s
+  shard 10/15  508 titles/s
+  shard 11/15  510 titles/s
+  shard 12/15  509 titles/s
+  shard 13/15  519 titles/s
+  shard 14/15  532 titles/s
+  shard 15/15  538 titles/s
+FinBERT argmax share: {'fb_neutral': 0.582, 'fb_positive': 0.249, 'fb_negative': 0.169}
+saved headline_scores.parquet

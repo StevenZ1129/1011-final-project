@@ -1,0 +1,21 @@
+  nasdaq: kept 21,778  nasdaq: kept 41,850  nasdaq: kept 52,125  nasdaq: kept 60,731  nasdaq: kept 73,376  nasdaq: kept 93,444  nasdaq: kept 115,582  nasdaq: kept 130,921  nasdaq: kept 148,278  nasdaq: kept 159,922  nasdaq: kept 169,324  nasdaq: kept 193,223  nasdaq: kept 210,156  nasdaq: kept 226,425  nasdaq: kept 247,749  nasdaq: kept 271,406  nasdaq: kept 279,586  nasdaq: kept 296,225  nasdaq: kept 311,523  nasdaq: kept 327,194  nasdaq: kept 342,230  nasdaq: kept 353,445  nasdaq: kept 370,971  nasdaq: kept 388,990  nasdaq: kept 396,797  nasdaq: kept 422,536  nasdaq: kept 449,441  nasdaq: kept 478,845  nasdaq: kept 511,852  nasdaq: kept 534,729  nasdaq: kept 561,461  nasdaq: kept 581,969  nasdaq: kept 620,964  nasdaq: kept 656,385  nasdaq: kept 684,655  nasdaq: kept 705,428  nasdaq: kept 723,472  nasdaq: kept 745,941  nasdaq: kept 772,298  nasdaq: kept 797,815  nasdaq: kept 816,718  nasdaq: kept 835,136  nasdaq: kept 858,055  nasdaq: kept 883,821  nasdaq: kept 901,715  nasdaq: kept 920,283  nasdaq: kept 944,247  nasdaq: kept 960,369  nasdaq: kept 991,169  nasdaq: kept 1,020,904  nasdaq: kept 1,043,201  nasdaq: kept 1,058,006  nasdaq: kept 1,078,833  nasdaq: kept 1,088,673  nasdaq: kept 1,110,447  nasdaq: kept 1,135,019  nasdaq: kept 1,155,062  nasdaq: kept 1,159,937
+  benzinga_etc: kept 28,106  benzinga_etc: kept 52,640  benzinga_etc: kept 82,601  benzinga_etc: kept 116,527  benzinga_etc: kept 138,956  benzinga_etc: kept 163,414  benzinga_etc: kept 183,104  benzinga_etc: kept 222,271  benzinga_etc: kept 260,384  benzinga_etc: kept 287,894  benzinga_etc: kept 311,153  benzinga_etc: kept 327,279  benzinga_etc: kept 351,617  benzinga_etc: kept 376,823  benzinga_etc: kept 378,023  benzinga_etc: kept 399,551  benzinga_etc: kept 421,857  benzinga_etc: kept 437,238  benzinga_etc: kept 463,530  benzinga_etc: kept 487,863  benzinga_etc: kept 507,440  benzinga_etc: kept 523,992  benzinga_etc: kept 547,724  benzinga_etc: kept 564,050  benzinga_etc: kept 593,722  benzinga_etc: kept 624,970  benzinga_etc: kept 648,257  benzinga_etc: kept 663,726  benzinga_etc: kept 682,850  benzinga_etc: kept 693,786  benzinga_etc: kept 714,295  benzinga_etc: kept 740,466  benzinga_etc: kept 758,170  benzinga_etc: kept 765,662
+rows in universe/date range : 1,925,599
+after URL de-dup            : 1,157,300
+after (ticker,date,title)   : 1,106,077
+list headlines (>=5 tickers): 153,366 (13.9%)
+unique titles to score      : 723,298
+        rows  tickers  list_share
+date                             
+2010    8012      377    0.062656
+2011   55270      415    0.091460
+2012   72937      419    0.085800
+2013   68166      430    0.100857
+2014   79056      436    0.104584
+2015  114047      445    0.109683
+2016  133340      455    0.146655
+2017  130505      457    0.128769
+2018  161275      463    0.169431
+2019  165556      455    0.176985
+2020  117913      440    0.177360
+saved /Users/pilipalapiu/Desktop/NYU/1011fp/src/../data/interim/news_headlines.parquet

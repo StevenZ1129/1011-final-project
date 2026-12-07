@@ -1,0 +1,25 @@
+{
+  "steps": 3000,
+  "batch": 512,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "reselect_every": 500,
+  "greedy_chunks": 20,
+  "taylor_eta": 0.05,
+  "lambdas": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "seeds": 5,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "workers": 5,
+  "smoke": false,
+  "final_test": true,
+  "preregistration_sha256": "1e911e37fb2056a7f1a9d6caffb5c1de3ccccf2128303161ac6f7937cec613d7",
+  "started_at": "2026-12-05T17:14:02"
+}

@@ -1,0 +1,23 @@
+{
+  "steps": 3000,
+  "batch": 512,
+  "lr": 0.001,
+  "weight_decay": 1e-05,
+  "reselect_every": 500,
+  "greedy_chunks": 20,
+  "taylor_eta": 0.05,
+  "lambdas": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "seeds": 5,
+  "budgets": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "workers": 5,
+  "smoke": false,
+  "final_test": false
+}

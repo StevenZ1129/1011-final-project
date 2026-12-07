@@ -1,0 +1,69 @@
+Universe: 505 tickers in the end-2016 S&P 500 list; 432 have FNSPID prices, 73 missing
+Clean rows: 695,725  (2010-02-03 .. 2016-12-29), symbols: 428
+train 482,073  val 106,380  test 107,272
+fitting Linear Regression ...
+fitting Ridge Regression ...
+fitting Decision Tree ...
+fitting Random Forest ...
+fitting Gradient Boosting ...
+
+Validation (2015)
+                 model  return_RMSE  return_MAE  return_R2  price_RMSE  price_MAE  price_R2  direction_accuracy
+           Random Walk     0.017228    0.011969  -0.000031    1.947161   0.946582  0.999435            0.006364
+      Ridge Regression     0.017259    0.011977  -0.003622    1.948959   0.946650  0.999434            0.509748
+     Linear Regression     0.017259    0.011977  -0.003622    1.948959   0.946650  0.999434            0.509748
+     Gradient Boosting     0.017400    0.012113  -0.020161    1.962747   0.956991  0.999426            0.489735
+Sector Mean Return 20d     0.017422    0.012145  -0.022697    1.964422   0.960021  0.999425            0.483897
+         Random Forest     0.017440    0.012101  -0.024861    1.964378   0.956330  0.999425            0.485072
+         Decision Tree     0.017531    0.012120  -0.035574    1.974522   0.957901  0.999419            0.498769
+Sector Mean Return 10d     0.017817    0.012467  -0.069654    2.006386   0.985707  0.999400            0.472382
+ Sector Mean Return 5d     0.018267    0.012757  -0.124281    2.048941   1.010075  0.999374            0.485815
+
+Test (2016), with old Kaggle-NYSE numbers for comparison
+                 model  return_RMSE  old_return_RMSE  return_R2  old_return_R2  price_RMSE  direction_accuracy
+      Ridge Regression     0.018896         0.020620  -0.000205       0.000036    1.894339            0.520294
+     Linear Regression     0.018896         0.020620  -0.000205       0.000036    1.894339            0.520294
+           Random Walk     0.018903         0.020630  -0.000942      -0.000905    1.893245            0.006824
+     Gradient Boosting     0.018934         0.020700  -0.004196      -0.007788    1.900849            0.517125
+         Decision Tree     0.018985         0.020690  -0.009672      -0.006732    1.901061            0.523622
+         Random Forest     0.019020         0.020700  -0.013347      -0.007740    1.907671            0.507364
+Sector Mean Return 20d     0.019069         0.020774  -0.018615      -0.014981    1.910127            0.496448
+Sector Mean Return 10d     0.019269         0.020964  -0.040089      -0.033654    1.942843            0.491591
+ Sector Mean Return 5d     0.019632         0.021288  -0.079615      -0.065805    1.988618            0.499366
+
+Sample complexity (Ridge, test 2016)
+ train_end_year  num_training_rows  return_RMSE  return_R2  price_RMSE  price_R2
+           2010              88363     0.019004  -0.011726    1.904975  0.999527
+           2011             185725     0.018920  -0.002732    1.894252  0.999532
+           2012             281115     0.018906  -0.001308    1.894179  0.999532
+           2013             381067     0.018905  -0.001140    1.895060  0.999532
+           2014             482073     0.018896  -0.000205    1.894339  0.999532
+
+Volume groups (test 2016)
+                      model  return_RMSE  return_R2  price_RMSE  price_R2
+         Ridge - Low Volume     0.017761  -0.000490    2.516882  0.999336
+   Random Walk - Low Volume     0.017764  -0.000766    2.514423  0.999337
+      Ridge - Medium Volume     0.018287  -0.000284    1.185497  0.998935
+Random Walk - Medium Volume     0.018294  -0.001007    1.184864  0.998936
+        Ridge - High Volume     0.020329   0.000222    1.785565  0.999722
+  Random Walk - High Volume     0.020343  -0.001153    1.785462  0.999722
+
+Decision-tree depth
+ max_depth  train_return_RMSE  train_return_R2  val_return_RMSE  val_return_R2  test_return_RMSE  test_return_R2  overfitting_gap
+         1           0.017670         0.007422         0.017247      -0.002287          0.018895       -0.000062        -0.000423
+         2           0.017625         0.012423         0.017249      -0.002479          0.018895       -0.000093        -0.000377
+         3           0.017609         0.014283         0.017291      -0.007417          0.018960       -0.006967        -0.000317
+         5           0.017514         0.024795         0.017531      -0.035574          0.018985       -0.009672         0.000017
+         8           0.017261         0.052865         0.017841      -0.072458          0.019345       -0.048351         0.000580
+        12           0.016739         0.109277         0.018082      -0.101641          0.019652       -0.081844         0.001343
+        20           0.015373         0.248726         0.018843      -0.196425          0.020081       -0.129545         0.003471
+
+Top-5 tree importances
+                     Decision Tree  Random Forest  Gradient Boosting
+market_return_1d          0.799540       0.755862           0.843904
+past_10_days_return       0.161471       0.097132           0.035558
+past_5_days_return        0.018050       0.093279           0.042585
+close_position            0.000000       0.016529           0.003947
+volatility_5d             0.002345       0.016136           0.033402
+
+All outputs in /Users/pilipalapiu/Desktop/NYU/1011fp/outputs/reproduction
