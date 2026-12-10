@@ -1,0 +1,33 @@
+{
+  "artifacts": {
+    "predictions_step0100.npz": "60cf96e423c1b805bd3a815a1cff1f12ddff795e2c310095104fbccc316d1881",
+    "checkpoint_step0500.pt": "7528d689f486329971b512aa54dd87b6e3aa53a6369401dcd359efdf13fad8bd",
+    "predictions_step0300.npz": "7be6e3b8bea82f4e96de9703474945cacf8c7703dd0b465fd097ebc8f1dabb98",
+    "predictions_step0500.npz": "d4507580f7fc7328d17b29918322e9ffd591e93856ef0aceb39c8d0a0a09bb93",
+    "original_run_comparison.json": "09594104f6bc86e3a0f45e3ac10ab526dcae5483769e616725b2876e9c0135d0",
+    "checkpoint_step0300.pt": "dfecb0c675ec5d10c4b119c5f4048306cacea8ee1eea9a54877545395bc4a34f",
+    "predictions_step0000.npz": "cb00954e1c1be8e480090d87928fad706d19e1ce350baf41020351a48f58fa3d",
+    "predictions_step2000.npz": "4c600822453326a0192f74d8bab41e24fa07f27889809d61724af2eeb8858f99",
+    "checkpoint_step0100.pt": "6b8ba89c655b4720cf3dcde0992a3b31faf136e25b9bfbdc87afac5bdc04ce89",
+    "checkpoint_step0000.pt": "8f7d374b7fb27234bb0f60d0acef73a4a51113dc323beb799b13a6468dc11a7e",
+    "checkpoint_step2000.pt": "cd1ce81a407e6008f33102b802414715a5dd300762818eea44d4b0b44151cb9f",
+    "predictions_step1000.npz": "fd5fb709b6119d05e5c5d45396cf11c78ba14497cb358cfcda3161f83d0898a5",
+    "checkpoint_step3000.pt": "174437f19c865b3190dd359ef8fdb1a0e38f4f34023c8b49127bcd5f18f22ee2",
+    "learning_curve.csv": "609b96120dfccc4222135590efa4bb13cacbef3ca5d7794dcb430b6d6cf4784b",
+    "predictions_step3000.npz": "578dab0ae260e5d5cc3d9455619ea6fa75073c1f0f2d93195eb05aa857557b20",
+    "checkpoint_step1000.pt": "c74b0c72ce3b911e33731e77acc5436188a30c7acf0cad3a61d24af89da22c46"
+  },
+  "original_comparison": {
+    "max_absolute_prediction_difference": 0.0,
+    "prediction_allclose_rtol1e-4_atol1e-5": true,
+    "old_dev_MSE": 2.903839454758758,
+    "new_dev_MSE": 2.903839454758758,
+    "original_versions": {
+      "python": "3.12.9",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "torch": "2.10.0"
+    },
+    "note": "Cross-version/platform numerical differences are possible; inspect before interpreting curves."
+  }
+}

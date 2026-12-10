@@ -1,0 +1,61 @@
+{
+  "contract": {
+    "experiment": "mlp_learning_curve_diagnostic",
+    "smoke": false,
+    "repo_root": "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project",
+    "source_dir": "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "weight_decays": [
+      1e-05,
+      0.001
+    ],
+    "steps": 3000,
+    "observations": [
+      0,
+      100,
+      300,
+      500,
+      1000,
+      2000,
+      3000
+    ],
+    "batch": 512,
+    "lr": 0.001,
+    "threads": 2,
+    "script_sha256": "14db7bef8cfce693da4e1f7e4fb120327037b633547b5b2b9e61b8e1f0434406",
+    "panel_sha256": "ec5fe80b8cdea76d7aa1f4789c6d0b8879292c9073b5bca7d9ba67fadea43da3",
+    "source_sha256": {
+      "run_selection.py": "6b36f447d2eee954ee676922987157f8d709d47fb8f4a81a547a021e732d2805",
+      "build_panel.py": "0fa45cba0734de29ba8115deccb3f9b31650d556ebed2f13683140ec87bd4619",
+      "price_features.py": "69af4f1dd25ed12c4dd36d1a9bda9e0ae1446f8b6bab69e4471eee9826bc8b21"
+    },
+    "saved_input_sha256": {
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed0.npz": "377725f1fae92ad8bd5a81e91b9150a7c2a9b140b3c7d1c79310b7acd5e0139e",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed0.json": "b5c7fd045cfb98eb283ec1f163b78c502008a82c70caeb5de6d62ce9799cdae8",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed1.npz": "dd82d3c33d66d9b67d0d31b7a61df59aeb4496e302b82629e1ee55f6e88aa5b7",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed1.json": "be2e6e89ef3031146a4b6fde0aa0ca368fbe11d4220bd0aa83f39386f777ca7c",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed2.npz": "fedf5b01650a0822b87232f45ded14f27e12ad9cbf0e991c2b6b0a469daf9f80",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed2.json": "a2497d17bfc6b95dc4e26090c65c429cb544605aaf5c2237f098d391cb98270a",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed3.npz": "e17f906cb4864db2ca7c09a21c02a141907a2313840795b223ddd50281da843c",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed3.json": "22f171d82d14ba6de48134bd5660ade94353530d286ac459670a11ddcabcd117",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed4.npz": "8d0f0fb199758dff641260b11b48387a825f93d26132b11b26c6786cf55901c7",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed4.json": "02d1a4e33e0f1ced21b2965da97b6e175774e1143b22b6ad4db1916dfddf9ec8",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/config.json": "ff134b27718e035e8d843b3792073939051adb6715586bd0dc077c56da31e33d"
+    },
+    "evaluation_role": "D",
+    "evaluation_year": 2018,
+    "versions": {
+      "python": "3.12.9",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "torch": "2.10.0"
+    }
+  },
+  "created_at": "20261209T164743_619512Z"
+}

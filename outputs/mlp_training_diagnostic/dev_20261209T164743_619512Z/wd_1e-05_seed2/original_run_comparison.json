@@ -1,0 +1,13 @@
+{
+  "max_absolute_prediction_difference": 0.0,
+  "prediction_allclose_rtol1e-4_atol1e-5": true,
+  "old_dev_MSE": 2.8440810651507933,
+  "new_dev_MSE": 2.8440810651507933,
+  "original_versions": {
+    "python": "3.12.9",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "torch": "2.10.0"
+  },
+  "note": "Cross-version/platform numerical differences are possible; inspect before interpreting curves."
+}

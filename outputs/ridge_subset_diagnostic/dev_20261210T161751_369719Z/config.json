@@ -1,0 +1,68 @@
+{
+  "contract": {
+    "experiment": "same_subset_ridge_dev_diagnostic",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "alphas": [
+      1,
+      100,
+      10000
+    ],
+    "solver": "cholesky",
+    "fit_intercept": true,
+    "dtype": "float64, using B's already-preprocessed float32 inputs/targets",
+    "evaluation_role": "D",
+    "evaluation_year": 2018,
+    "mlp_checkpoints": [
+      100,
+      3000
+    ],
+    "mlp_weight_decay": 1e-05,
+    "panel_sha256": "ec5fe80b8cdea76d7aa1f4789c6d0b8879292c9073b5bca7d9ba67fadea43da3",
+    "B_source_sha256": {
+      "run_selection.py": "6b36f447d2eee954ee676922987157f8d709d47fb8f4a81a547a021e732d2805",
+      "build_panel.py": "0fa45cba0734de29ba8115deccb3f9b31650d556ebed2f13683140ec87bd4619",
+      "price_features.py": "69af4f1dd25ed12c4dd36d1a9bda9e0ae1446f8b6bab69e4471eee9826bc8b21"
+    },
+    "saved_input_sha256": {
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed0.npz": "377725f1fae92ad8bd5a81e91b9150a7c2a9b140b3c7d1c79310b7acd5e0139e",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed0.json": "b5c7fd045cfb98eb283ec1f163b78c502008a82c70caeb5de6d62ce9799cdae8",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed1.npz": "dd82d3c33d66d9b67d0d31b7a61df59aeb4496e302b82629e1ee55f6e88aa5b7",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed1.json": "be2e6e89ef3031146a4b6fde0aa0ca368fbe11d4220bd0aa83f39386f777ca7c",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed2.npz": "fedf5b01650a0822b87232f45ded14f27e12ad9cbf0e991c2b6b0a469daf9f80",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed2.json": "a2497d17bfc6b95dc4e26090c65c429cb544605aaf5c2237f098d391cb98270a",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed3.npz": "e17f906cb4864db2ca7c09a21c02a141907a2313840795b223ddd50281da843c",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed3.json": "22f171d82d14ba6de48134bd5660ade94353530d286ac459670a11ddcabcd117",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed4.npz": "8d0f0fb199758dff641260b11b48387a825f93d26132b11b26c6786cf55901c7",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/individual_runs/all_P_random_seed4.json": "02d1a4e33e0f1ced21b2965da97b6e175774e1143b22b6ad4db1916dfddf9ec8",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/span_transfer/dev/config.json": "ff134b27718e035e8d843b3792073939051adb6715586bd0dc077c56da31e33d"
+    },
+    "saved_mlp_sha256": {
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/config.json": "ca8a69eb533ce366dab0b984af8bb05eaab758a01a5498313b6eb47d3cf45c7e",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/dev_rows.csv": "982e89bafc425bb9493bba8fb231b93939f801603db38f0e112ce17237553eb8",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/selected_rows.csv": "aaaef3f5e9055b377fd63d56dd01e5bb1f5a1547633418abd8fcc0b77da27bed",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed0/predictions_step0100.npz": "60cf96e423c1b805bd3a815a1cff1f12ddff795e2c310095104fbccc316d1881",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed0/predictions_step3000.npz": "578dab0ae260e5d5cc3d9455619ea6fa75073c1f0f2d93195eb05aa857557b20",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed1/predictions_step0100.npz": "b2f6452e396f978d9df07bf38ec0131b1ad81fdb577766df93e89727da4024e2",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed1/predictions_step3000.npz": "0269a16b942260a3231358197d48a3df7625b2b8036a52ba47cad75423a7a2b7",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed2/predictions_step0100.npz": "998e3162a622b8ce2b696234d996f9140a7ed514420340025cba54d423206815",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed2/predictions_step3000.npz": "8261ab647188115964253e97bc8cacc1c90ba6098416e9e44ff526dbbbc8e733",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed3/predictions_step0100.npz": "df37a268be37bda132a8e275c9dd7b26d61b10907018fe4c9f6b885145092934",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed3/predictions_step3000.npz": "930fedbc7d4f0e5dc8f9618c8dd907aec3e8fa2ad7a111d324b55db088057ccc",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed4/predictions_step0100.npz": "2005ece91d5a4831a0a6d92f4c20e75f0eab09b2c3770f3f76543429d8539d00",
+      "/Users/shiyili/Desktop/dsga_1011/final_project/1011-final-project/outputs/mlp_training_diagnostic/dev_20261209T164743_619512Z/wd_1e-05_seed4/predictions_step3000.npz": "bd862f90460758f7cc7e7e9d5f56ae828c1824c8f6a00a66185f0394e5081a7f"
+    },
+    "script_sha256": "fd11e46d61ea61e51700d1e1388f3d3453e9423647e07136663a984de1a36c6e",
+    "validation_helper_sha256": "14db7bef8cfce693da4e1f7e4fb120327037b633547b5b2b9e61b8e1f0434406",
+    "sklearn_version": "1.6.1",
+    "numpy_version": "1.26.4",
+    "automatic_alpha_selection": false,
+    "threads": 1
+  },
+  "created_at": "20261210T161751_369719Z"
+}
