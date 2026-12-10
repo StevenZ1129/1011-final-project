@@ -1,0 +1,14 @@
+{
+  "analysis_script_sha256": "c8119be000100bc4b640a07d4dd3a2ac111bcc5b289342a0dbef56a9b727409d",
+  "runs_sha256": "073f4296929c8b6b693f15c98c6df5ebc63b7995bef16dc924395b578d11b640",
+  "panel_sha256": "ec5fe80b8cdea76d7aa1f4789c6d0b8879292c9073b5bca7d9ba67fadea43da3",
+  "focus_quarter": "2015Q3",
+  "focus_was_selected_after_development_inspection": true,
+  "zero_dev_MSE": 2.490558546825606,
+  "control_mean_MSE": 2.8773356485805257,
+  "error_bars": "SD across training/subsampling seeds; not temporal confidence intervals",
+  "feature_correlations": "20 cohort-level descriptive associations; no causal or significance claims",
+  "error_buckets": "Defined by control absolute errors separately per seed; contributions sum to total loss delta",
+  "multiplicity": "Twenty quarters inspected; no confirmatory claim for the selected best quarter",
+  "comparability": "All subsets use the same globally P-fitted preprocessing; companies and market regimes differ across quarters"
+}

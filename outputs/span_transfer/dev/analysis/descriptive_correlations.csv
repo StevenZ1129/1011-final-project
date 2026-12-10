@@ -1,0 +1,7 @@
+feature,spearman_rho,n_quarters,outcome
+recency_order,-0.10676691729323308,20,quarter_mean_D_MSE
+selected_mean_vol20,-0.21654135338345865,20,quarter_mean_D_MSE
+selected_news_share,-0.18646616541353384,20,quarter_mean_D_MSE
+selected_mean_abs_y,-0.05263157894736842,20,quarter_mean_D_MSE
+selected_sector_hhi,-0.3383458646616541,20,quarter_mean_D_MSE
+available_y_std,0.0015037593984962405,20,quarter_mean_D_MSE

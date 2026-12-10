@@ -1,0 +1,46 @@
+{
+  "contract": {
+    "experiment": "span_transfer_dev",
+    "samples": 20000,
+    "seeds": [
+      0
+    ],
+    "quarters": [
+      "2012Q1",
+      "2016Q4"
+    ],
+    "training_config": {
+      "steps": 20,
+      "batch": 512,
+      "lr": 0.001,
+      "weight_decay": 1e-05,
+      "reselect_every": 500,
+      "greedy_chunks": 20,
+      "taylor_eta": 0.05
+    },
+    "threads": 2,
+    "smoke": true,
+    "evaluation_role": "D",
+    "evaluation_year": 2018,
+    "sampling": "fixed uniform subset without replacement per fit",
+    "training_batches": "sampled with replacement by the unchanged B train function",
+    "reference_used": false,
+    "reselection_used": false,
+    "quarter_rule": "feature-date cohort; preserve existing panel purging",
+    "preprocessing": "unchanged B load(); numeric scaling fitted on all P",
+    "panel_sha256": "ec5fe80b8cdea76d7aa1f4789c6d0b8879292c9073b5bca7d9ba67fadea43da3",
+    "source_sha256": {
+      "run_selection.py": "6b36f447d2eee954ee676922987157f8d709d47fb8f4a81a547a021e732d2805",
+      "build_panel.py": "0fa45cba0734de29ba8115deccb3f9b31650d556ebed2f13683140ec87bd4619",
+      "price_features.py": "69af4f1dd25ed12c4dd36d1a9bda9e0ae1446f8b6bab69e4471eee9826bc8b21"
+    },
+    "script_sha256": "5a9f75fc9cf1aed1732a5f39e4222d50482f1cdac6b88f6a86215e308fd1dee3",
+    "versions": {
+      "python": "3.12.9",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "torch": "2.10.0"
+    }
+  },
+  "created_at": "2026-12-08T00:13:54.215823+00:00"
+}
