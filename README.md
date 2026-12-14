@@ -3,8 +3,6 @@
 Fundamentals of NLP final project. Testbed: FNSPID financial news + daily prices,
 predicting next-day (market-adjusted) stock returns for the end-2016 S&P 500 universe.
 
-[中文版 README](README_zh.md)
-
 ## Data (not in the repo)
 
 | what | where | used by |
@@ -111,7 +109,7 @@ Each model's MSE weights all D stock-days equally, then the five results are ave
 
 Restricting fitting reduces error, but none of the checked configurations beats zero prediction in mean D-MSE; Ridge with alpha=10000 also loses to zero on all five subsets. The original 105 span-transfer fits are retained. Their quarter differences describe relative dev performance under the current learner/configuration, not universal transfer value of a quarter. No wholesale learner replacement or quarter rerun has been performed; the R domain-classifier AUC and distribution-matching selector remain unimplemented. All new findings are exploratory on D, without new locked-test confirmation.
 
-See the [learner diagnostic record (Chinese)](reports/learner_diagnostic_summary.md) for full settings, results and limitations. Completed outputs:
+Completed outputs:
 
 | diagnostic | tables | figures |
 |---|---|---|

@@ -13,3 +13,12 @@ __pycache__/
 # smoke-test runs
 outputs/selection/smoke/
 outputs/interventions/smoke/
+
+# written report, LaTeX and local documents stay out of the repository
+report/
+reports/
+*.tex
+*.bib
+*.sty
+*.docx
+README_zh.md
