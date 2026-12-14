@@ -46,10 +46,16 @@ CFG = dict(steps=3000, batch=512, lr=1e-3, weight_decay=1e-5, reselect_every=500
 
 # ----------------------------------------------------------------------------- data
 
-def load():
-    df = pd.read_parquet(PANEL)
-    sectors = sorted(df["sector"].unique())
+def load(path=PANEL, filters=None):
+    """Load the panel. `path` defaults to data/interim/panel.parquet; `filters` is
+    passed to pd.read_parquet (e.g. [("role", "in", ["P", "D"])]). Standardisation
+    always uses the P rows, and the sector dummies always use every sector in the
+    file, so filtering rows does not change the feature columns."""
+    df = pd.read_parquet(path, filters=filters).reset_index(drop=True)
+    sectors = sorted(pd.read_parquet(path, columns=["sector"])["sector"].unique())
     pool = df["role"] == "P"
+    if not pool.any():
+        raise ValueError("load(): the P rows are needed for standardisation")
     mu = df.loc[pool, FEATURES].mean()
     sd = df.loc[pool, FEATURES].std(ddof=0).replace(0, 1)
     X = ((df[FEATURES] - mu) / sd).to_numpy(np.float32)

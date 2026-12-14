@@ -14,9 +14,8 @@ __pycache__/
 outputs/selection/smoke/
 outputs/interventions/smoke/
 
-# written report, LaTeX and local documents stay out of the repository
+# LaTeX report and local documents stay out of the repository
 report/
-reports/
 *.tex
 *.bib
 *.sty

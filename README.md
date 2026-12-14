@@ -26,7 +26,7 @@ Run scripts with `python -I` when they read the downloaded data.
 | 3. clean headline table (dedup, list headlines) | `src/build_news_table.py` | `data/interim/news_headlines.parquet` |
 | 4. LM + FinBERT headline scores | `src/score_headlines.py` | `data/interim/headline_scores.parquet` |
 | 5. stock-day news features (one-day lag rule) | `src/news_features.py` | `data/interim/news_features_{lag,same}.parquet` |
-| 6. do text features matter? | `src/news_ablation.py`, `src/news_diagnostics.py` | `outputs/news_ablation/` |
+| 6. do text features matter? | `src/news_ablation.py`, `src/news_diagnostics.py`, `src/news_event_returns.py` | `outputs/news_ablation/` |
 | 7. P/R/D/T panel | `src/build_panel.py` | `data/interim/panel.parquet` |
 | 8. GLISTER vs random, reference-window sensitivity | `src/run_selection.py`, `src/analyze_selection.py` | `outputs/selection/dev/` |
 | 9. coverage interventions (dev) | `src/run_interventions.py`, `src/analyze_interventions.py` | `outputs/interventions/dev/` |
@@ -109,7 +109,7 @@ Each model's MSE weights all D stock-days equally, then the five results are ave
 
 Restricting fitting reduces error, but none of the checked configurations beats zero prediction in mean D-MSE; Ridge with alpha=10000 also loses to zero on all five subsets. The original 105 span-transfer fits are retained. Their quarter differences describe relative dev performance under the current learner/configuration, not universal transfer value of a quarter. No wholesale learner replacement or quarter rerun has been performed; the R domain-classifier AUC and distribution-matching selector remain unimplemented. All new findings are exploratory on D, without new locked-test confirmation.
 
-Completed outputs:
+See the [learner diagnostic record](reports/learner_diagnostic_summary.md) for full settings, results and limitations. Completed outputs:
 
 | diagnostic | tables | figures |
 |---|---|---|
